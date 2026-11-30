@@ -5471,7 +5471,7 @@
       "id": "mutual-fund-1715-80000000",
       "category": "mutual-fund",
       "company": "NIC ASIA Equity Opportunity Fund",
-      "symbol": "NICEOF",
+      "symbol": "NICEF",
       "units": "80000000.00",
       "price": "10.00",
       "ratio": null,
@@ -5483,7 +5483,7 @@
       "listing_date": null,
       "dates_announced": true,
       "url": "https://www.sharesansar.com/announcementdetail/nic-asia-capital-limited-has-published-an-offer-letter-to-issue-80-million-units-of-rs-10-face-value-each-mutual-fund-scheme-nic-asia-equity-opportunity-fund-to-the-general-public-from-7th-ashoj-to-13th-ashoj-2083-2026-09-07",
-      "company_url": "https://www.sharesansar.com/company/niceof"
+      "company_url": "https://www.sharesansar.com/company/nicef"
     },
     {
       "id": "debenture-1720-3000000",
@@ -5549,12 +5549,12 @@
       "ratio": null,
       "issue_manager": "Citizens Capital Limited",
       "opening_date": "2026-11-18",
-      "closing_date": "2026-12-02",
+      "closing_date": "2026-11-30",
       "last_closing_date": "2026-12-02",
       "book_closure_date": null,
       "listing_date": null,
       "dates_announced": true,
-      "url": "https://www.sharesansar.com/announcementdetail/citizens-capital-limited-has-extended-its-100-million-units-of-rs-10-face-value-each-mutual-fund-scheme-citizens-super-50-to-the-general-public-till-16th-mangsir-2083-2026-11-23",
+      "url": "https://www.sharesansar.com/announcementdetail/citizens-capital-limited-is-closing-its-100-million-units-of-rs-10-face-value-each-citizens-super-50-to-the-general-public-from-today-14th-mangsir-2083-2026-11-30",
       "company_url": "https://www.sharesansar.com/company/c50mf"
     },
     {
@@ -5567,7 +5567,7 @@
       "ratio": null,
       "issue_manager": "Nabil Investment Banking Limited",
       "opening_date": "2026-11-25",
-      "closing_date": "2026-11-30",
+      "closing_date": "2026-12-09",
       "last_closing_date": "2026-12-09",
       "book_closure_date": null,
       "listing_date": null,

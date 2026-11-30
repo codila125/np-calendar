@@ -1359,16 +1359,16 @@ UID:issue-mutual-fund-1715-80000000@codila125.github.io
 DTSTAMP:20260923T000000Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260930
-SUMMARY:Mutual funds: NIC ASIA Equity Opportunity Fund (NICEOF)
-DESCRIPTION:Mutual funds · NICEOF\nPrice: Rs 10\nUnits: 80\,000\,000\nOpen
- s 23 Sep 2026\, closes 29 Sep 2026\nMay stay open until 7 Oct 2026\nIssue 
- manager: NIC Asia Capital Limited
+SUMMARY:Mutual funds: NIC ASIA Equity Opportunity Fund (NICEF)
+DESCRIPTION:Mutual funds · NICEF\nPrice: Rs 10\nUnits: 80\,000\,000\nOpens
+  23 Sep 2026\, closes 29 Sep 2026\nMay stay open until 7 Oct 2026\nIssue m
+ anager: NIC Asia Capital Limited
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Mutual funds opens today: NIC ASIA Equity Opportunity Fund (NIC
- EOF)
+ EF)
 TRIGGER;VALUE=DATE-TIME:20260923T031500Z
 END:VALARM
 END:VEVENT
@@ -1392,10 +1392,11 @@ BEGIN:VEVENT
 UID:issue-mutual-fund-1695-100000000@codila125.github.io
 DTSTAMP:20261118T000000Z
 DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261201
 SUMMARY:Mutual funds: Citizens Super 50 (C50MF)
 DESCRIPTION:Mutual funds · C50MF\nPrice: Rs 10\nUnits: 100\,000\,000\nOpen
- s 18 Nov 2026\, closes 2 Dec 2026\nIssue manager: Citizens Capital Limited
+ s 18 Nov 2026\, closes 30 Nov 2026\nMay stay open until 2 Dec 2026\nIssue 
+ manager: Citizens Capital Limited
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1408,11 +1409,11 @@ BEGIN:VEVENT
 UID:issue-mutual-fund-1622-100000000@codila125.github.io
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261210
 SUMMARY:Mutual funds: Nabil Growth Fund (NGF)
 DESCRIPTION:Mutual funds · NGF\nPrice: Rs 10\nUnits: 100\,000\,000\nOpens 
- 25 Nov 2026\, closes 30 Nov 2026\nMay stay open until 9 Dec 2026\nIssue ma
- nager: Nabil Investment Banking Limited
+ 25 Nov 2026\, closes 9 Dec 2026\nIssue manager: Nabil Investment Banking L
+ imited
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
