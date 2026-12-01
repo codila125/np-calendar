@@ -5489,7 +5489,7 @@
       "id": "debenture-1720-3000000",
       "category": "debenture",
       "company": "6% RBBL Debenture 2089",
-      "symbol": "RBBLD89",
+      "symbol": "RBBD89",
       "units": "3000000.00",
       "price": "1000.00",
       "ratio": null,
@@ -5498,10 +5498,10 @@
       "closing_date": "2026-10-27",
       "last_closing_date": "2026-10-29",
       "book_closure_date": null,
-      "listing_date": null,
+      "listing_date": "2026-12-01",
       "dates_announced": true,
-      "url": "https://www.sharesansar.com/company/rbbld89",
-      "company_url": "https://www.sharesansar.com/company/rbbld89"
+      "url": "https://www.sharesansar.com/company/rbbd89",
+      "company_url": "https://www.sharesansar.com/company/rbbd89"
     },
     {
       "id": "ipo-migrant-1171-422500",
