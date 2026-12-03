@@ -1409,11 +1409,11 @@ BEGIN:VEVENT
 UID:issue-mutual-fund-1622-100000000@codila125.github.io
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261204
 SUMMARY:Mutual funds: Nabil Growth Fund (NGF)
 DESCRIPTION:Mutual funds · NGF\nPrice: Rs 10\nUnits: 100\,000\,000\nOpens 
- 25 Nov 2026\, closes 9 Dec 2026\nIssue manager: Nabil Investment Banking L
- imited
+ 25 Nov 2026\, closes 3 Dec 2026\nMay stay open until 9 Dec 2026\nIssue man
+ ager: Nabil Investment Banking Limited
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
