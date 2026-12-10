@@ -8,42 +8,6 @@ X-WR-CALDESC:Opening and closing dates of stock issues in Nepal.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:issue-right-share-628-893025-bookclosure@codila125.github.io
-DTSTAMP:20220105T000000Z
-DTSTART;VALUE=DATE:20220105
-DTEND;VALUE=DATE:20220106
-SUMMARY:Book closure: Chhyangdi Hydropower Company Limited (CHL)
-DESCRIPTION:Right share · CHL\nBook closure: 5 Jan 2022\nShareholders must
-  hold CHL by this date to be eligible for the right share.\nBuy at least 3
-  trading days before it: settlement is T+2.\nRatio: 10:3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book closure in 3 days: Chhyangdi Hydropower Company Limited (C
- HL)
-TRIGGER;VALUE=DATE-TIME:20220102T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:issue-right-share-628-893025@codila125.github.io
-DTSTAMP:20220125T000000Z
-DTSTART;VALUE=DATE:20220125
-DTEND;VALUE=DATE:20220215
-SUMMARY:Right share: Chhyangdi Hydropower Company Limited (CHL)
-DESCRIPTION:Right share · CHL\nPrice: Rs 100\nUnits: 893\,025\nRatio: 10:3
- \nBook closure: 5 Jan 2022\nOpens 25 Jan 2022\, closes 14 Feb 2022\nIssue 
- manager: Global IME Capital Ltd.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Right share opens today: Chhyangdi Hydropower Company Limited (
- CHL)
-TRIGGER;VALUE=DATE-TIME:20220125T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:issue-right-share-141-5275572-bookclosure@codila125.github.io
 DTSTAMP:20220204T000000Z
 DTSTART;VALUE=DATE:20220204
@@ -59,40 +23,6 @@ ACTION:DISPLAY
 DESCRIPTION:Book closure in 3 days: Shikhar Insurance Company Limited (SICL
  )
 TRIGGER;VALUE=DATE-TIME:20220201T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:issue-right-share-136-4630344-bookclosure@codila125.github.io
-DTSTAMP:20220213T000000Z
-DTSTART;VALUE=DATE:20220213
-DTEND;VALUE=DATE:20220214
-SUMMARY:Book closure: IME General Insurance Limited (IGIL)
-DESCRIPTION:Right share · IGIL\nBook closure: 13 Feb 2022\nShareholders mu
- st hold IGIL by this date to be eligible for the right share.\nBuy at leas
- t 3 trading days before it: settlement is T+2.\nRatio: 10:4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book closure in 3 days: IME General Insurance Limited (IGIL)
-TRIGGER;VALUE=DATE-TIME:20220210T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:issue-right-share-136-4630344@codila125.github.io
-DTSTAMP:20220306T000000Z
-DTSTART;VALUE=DATE:20220306
-DTEND;VALUE=DATE:20220328
-SUMMARY:Right share: IME General Insurance Limited (IGIL)
-DESCRIPTION:Right share · IGIL\nPrice: Rs 100\nUnits: 4\,630\,344\nRatio: 
- 10:4\nBook closure: 13 Feb 2022\nOpens 6 Mar 2022\, closes 27 Mar 2022\nIs
- sue manager: Global IME Capital Ltd.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Right share opens today: IME General Insurance Limited (IGIL)
-TRIGGER;VALUE=DATE-TIME:20220306T031500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -148,22 +78,6 @@ TRIGGER;VALUE=DATE-TIME:20220408T031500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:issue-right-share-628-893025-listing@codila125.github.io
-DTSTAMP:20220421T000000Z
-DTSTART;VALUE=DATE:20220421
-DTEND;VALUE=DATE:20220422
-SUMMARY:Lists today: Chhyangdi Hydropower Company Limited (CHL)
-DESCRIPTION:Right share · CHL\nListing date: 21 Apr 2022\nApplication was 
- open 25 Jan 2022 to 14 Feb 2022
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lists today: Chhyangdi Hydropower Company Limited (CHL)
-TRIGGER;VALUE=DATE-TIME:20220421T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:issue-right-share-25-3454474.28-bookclosure@codila125.github.io
 DTSTAMP:20220504T000000Z
 DTSTART;VALUE=DATE:20220504
@@ -195,22 +109,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Right share opens today: Nepal Finance Limited (NFS)
 TRIGGER;VALUE=DATE-TIME:20220520T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:issue-right-share-136-4630344-listing@codila125.github.io
-DTSTAMP:20220606T000000Z
-DTSTART;VALUE=DATE:20220606
-DTEND;VALUE=DATE:20220607
-SUMMARY:Lists today: IME General Insurance Limited (IGIL)
-DESCRIPTION:Right share · IGIL\nListing date: 6 Jun 2022\nApplication was 
- open 6 Mar 2022 to 27 Mar 2022
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lists today: IME General Insurance Limited (IGIL)
-TRIGGER;VALUE=DATE-TIME:20220606T031500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
