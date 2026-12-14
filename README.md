@@ -1,5 +1,7 @@
 # np-calendar
 
+[![CI](https://github.com/codila125/np-calendar/actions/workflows/ci.yml/badge.svg)](https://github.com/codila125/np-calendar/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/codila125/np-calendar.svg)](LICENSE)
+
 Month calendar and `.ics` feeds for Nepali **stock issues** (IPO, FPO, right share, IPO for
 locals, IPO for migrant workers, mutual funds, debentures), plus standings, match schedule and feeds for the **Nepal Premier
 League 2026 (Season 3)**, 26 Oct – 21 Nov 2026 at TU Ground, Kirtipur.
