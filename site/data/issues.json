@@ -5630,6 +5630,24 @@
       "company_url": "https://www.sharesansar.com/company/hphl"
     },
     {
+      "id": "right-share-446-74587835",
+      "category": "right-share",
+      "company": "NIC Asia Bank Limited",
+      "symbol": "NICA",
+      "units": "74587835.00",
+      "price": "100.00",
+      "ratio": "1:0.50",
+      "issue_manager": "NIMB Ace Capital Limited",
+      "opening_date": "2027-01-01",
+      "closing_date": "2027-01-21",
+      "last_closing_date": null,
+      "book_closure_date": "2026-11-27",
+      "listing_date": null,
+      "dates_announced": true,
+      "url": "https://www.sharesansar.com/announcementdetail/nic-asia-bank-limited-has-published-an-offer-letter-to-issue-a-21-ratio-74587835-units-right-share-to-its-shareholders-from-17th-poush-2083-to-7th-magh-2083-2026-12-17",
+      "company_url": "https://www.sharesansar.com/company/nica"
+    },
+    {
       "id": "ipo-1363-1200000",
       "category": "ipo",
       "company": "Aashutosh Energy Limited",
@@ -5664,24 +5682,6 @@
       "dates_announced": false,
       "url": "https://www.sharesansar.com/company/kpl",
       "company_url": "https://www.sharesansar.com/company/kpl"
-    },
-    {
-      "id": "right-share-446-74587835",
-      "category": "right-share",
-      "company": "NIC Asia Bank Limited",
-      "symbol": "NICA",
-      "units": "74587835.00",
-      "price": "100.00",
-      "ratio": "1:0.50",
-      "issue_manager": "NIMB Ace Capital Limited",
-      "opening_date": null,
-      "closing_date": null,
-      "last_closing_date": null,
-      "book_closure_date": "2026-11-27",
-      "listing_date": null,
-      "dates_announced": false,
-      "url": "https://www.sharesansar.com/company/nica",
-      "company_url": "https://www.sharesansar.com/company/nica"
     },
     {
       "id": "right-share-541-4294242",
