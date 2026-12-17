@@ -284,24 +284,6 @@
       "company_url": "https://www.sharesansar.com/company/czbil"
     },
     {
-      "id": "mutual-fund-1073-120000000",
-      "category": "mutual-fund",
-      "company": "NIBL Samriddhi Fund - 2",
-      "symbol": "NIBSF2",
-      "units": "120000000.00",
-      "price": "10.00",
-      "ratio": null,
-      "issue_manager": "NIBL Ace Capital Ltd",
-      "opening_date": "2021-04-26",
-      "closing_date": "2021-04-29",
-      "last_closing_date": "2021-05-10",
-      "book_closure_date": null,
-      "listing_date": "2021-06-25",
-      "dates_announced": true,
-      "url": "https://www.sharesansar.com/announcementdetail/nibl-ace-capital-limited-has-published-an-offer-letter-to-issue-120-million-units-of-rs-10-face-value-each-mutual-fund-scheme-worth-rs-12-billion-nibl-samriddhi-fund-ii-to-the-general-public-from-13th-baisakh-to-16th-baisakh-2078-2021-04-18",
-      "company_url": "https://www.sharesansar.com/company/nibsf2"
-    },
-    {
       "id": "mutual-fund-1076-100000000",
       "category": "mutual-fund",
       "company": "Prabhu Select Fund",
@@ -5736,6 +5718,24 @@
       "dates_announced": false,
       "url": "https://www.sharesansar.com/company/upcl",
       "company_url": "https://www.sharesansar.com/company/upcl"
+    },
+    {
+      "id": "mutual-fund-1696-100000000",
+      "category": "mutual-fund",
+      "company": "Kumari Equity Fund 2",
+      "symbol": "KEF2",
+      "units": "100000000.00",
+      "price": "10.00",
+      "ratio": null,
+      "issue_manager": "Kumari Capital Limited",
+      "opening_date": null,
+      "closing_date": null,
+      "last_closing_date": null,
+      "book_closure_date": null,
+      "listing_date": null,
+      "dates_announced": false,
+      "url": "https://www.sharesansar.com/company/kef2",
+      "company_url": "https://www.sharesansar.com/company/kef2"
     },
     {
       "id": "debenture-1105-12000000",
