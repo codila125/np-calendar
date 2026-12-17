@@ -2326,4 +2326,21 @@ DESCRIPTION:Book closure in 3 days: Prabhu Insurance Company Limited (PRIN)
 TRIGGER;VALUE=DATE-TIME:20261219T031500Z
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:issue-right-share-541-4294242-bookclosure@codila125.github.io
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Book closure: Mandakini Hydropower Limited (MHL)
+DESCRIPTION:Right share · MHL\nBook closure: 29 Dec 2026\nShareholders mus
+ t hold MHL by this date to be eligible for the right share.\nBuy at least 
+ 3 trading days before it: settlement is T+2.\nRatio: 1:0.664
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book closure in 3 days: Mandakini Hydropower Limited (MHL)
+TRIGGER;VALUE=DATE-TIME:20261226T031500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
