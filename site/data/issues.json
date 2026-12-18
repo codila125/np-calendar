@@ -5612,6 +5612,24 @@
       "company_url": "https://www.sharesansar.com/company/hphl"
     },
     {
+      "id": "ipo-1553-729000",
+      "category": "ipo",
+      "company": "Kantipur Pharmaceuticals Lab Limited",
+      "symbol": "KPL",
+      "units": "729000.00",
+      "price": "100.00",
+      "ratio": null,
+      "issue_manager": "Muktinath Capital Limited",
+      "opening_date": "2027-01-01",
+      "closing_date": "2027-01-06",
+      "last_closing_date": "2027-01-18",
+      "book_closure_date": null,
+      "listing_date": null,
+      "dates_announced": true,
+      "url": "https://www.sharesansar.com/announcementdetail/kantipur-pharmaceuticals-lab-limited-has-published-an-offer-letter-to-issue-729000-units-ipo-shares-to-the-general-public-from-17th-poush-to-22nd-poush-2083-2026-12-18",
+      "company_url": "https://www.sharesansar.com/company/kpl"
+    },
+    {
       "id": "right-share-446-74587835",
       "category": "right-share",
       "company": "NIC Asia Bank Limited",
@@ -5646,24 +5664,6 @@
       "dates_announced": false,
       "url": "https://www.sharesansar.com/company/aeltd",
       "company_url": "https://www.sharesansar.com/company/aeltd"
-    },
-    {
-      "id": "ipo-1553-1700000",
-      "category": "ipo",
-      "company": "Kantipur Pharmaceuticals Lab Limited",
-      "symbol": "KPL",
-      "units": "1700000.00",
-      "price": "100.00",
-      "ratio": null,
-      "issue_manager": "Muktinath Capital Limited",
-      "opening_date": null,
-      "closing_date": null,
-      "last_closing_date": null,
-      "book_closure_date": null,
-      "listing_date": null,
-      "dates_announced": false,
-      "url": "https://www.sharesansar.com/company/kpl",
-      "company_url": "https://www.sharesansar.com/company/kpl"
     },
     {
       "id": "right-share-541-4294242",
