@@ -482,24 +482,6 @@
       "company_url": "https://www.sharesansar.com/company/ebld86"
     },
     {
-      "id": "right-share-141-5275572",
-      "category": "right-share",
-      "company": "Shikhar Insurance Company Limited",
-      "symbol": "SICL",
-      "units": "5275572.00",
-      "price": "100.00",
-      "ratio": "10:3",
-      "issue_manager": "NIBL Ace Capital Ltd",
-      "opening_date": "2022-03-15",
-      "closing_date": "2022-04-04",
-      "last_closing_date": null,
-      "book_closure_date": "2022-02-04",
-      "listing_date": "2022-06-10",
-      "dates_announced": true,
-      "url": "https://www.sharesansar.com/announcementdetail/shikhar-insurance-company-limited-is-issuing-its-1-03-ratio-5275572-units-right-share-to-its-shareholders-from-1st-chaitra-to-21st-chaitra-2078-2022-02-25",
-      "company_url": "https://www.sharesansar.com/company/sicl"
-    },
-    {
       "id": "debenture-1142-2500000",
       "category": "debenture",
       "company": "10% Prime Debenture 2088",
@@ -5648,6 +5630,24 @@
       "company_url": "https://www.sharesansar.com/company/nica"
     },
     {
+      "id": "mutual-fund-1696-100000000",
+      "category": "mutual-fund",
+      "company": "Kumari Equity Fund 2",
+      "symbol": "KEF2",
+      "units": "100000000.00",
+      "price": "10.00",
+      "ratio": null,
+      "issue_manager": "Kumari Capital Limited",
+      "opening_date": "2027-01-05",
+      "closing_date": "2027-01-08",
+      "last_closing_date": "2027-01-19",
+      "book_closure_date": null,
+      "listing_date": null,
+      "dates_announced": true,
+      "url": "https://www.sharesansar.com/announcementdetail/kumari-capital-limited-has-published-an-offer-letter-to-issue-100-million-units-of-rs-10-face-value-each-mutual-fund-scheme-kumari-equity-fund-2-to-the-general-public-from-21st-poush-to-24th-poush-2083-2026-12-22",
+      "company_url": "https://www.sharesansar.com/company/kef2"
+    },
+    {
       "id": "ipo-1363-1200000",
       "category": "ipo",
       "company": "Aashutosh Energy Limited",
@@ -5720,22 +5720,22 @@
       "company_url": "https://www.sharesansar.com/company/upcl"
     },
     {
-      "id": "mutual-fund-1696-100000000",
-      "category": "mutual-fund",
-      "company": "Kumari Equity Fund 2",
-      "symbol": "KEF2",
-      "units": "100000000.00",
-      "price": "10.00",
-      "ratio": null,
-      "issue_manager": "Kumari Capital Limited",
+      "id": "right-share-656-45738000",
+      "category": "right-share",
+      "company": "Sahas Urja Limited",
+      "symbol": "SAHAS",
+      "units": "45738000.00",
+      "price": "100.00",
+      "ratio": "1:1",
+      "issue_manager": "NIMB Ace Capital Limited",
       "opening_date": null,
       "closing_date": null,
       "last_closing_date": null,
       "book_closure_date": null,
       "listing_date": null,
       "dates_announced": false,
-      "url": "https://www.sharesansar.com/company/kef2",
-      "company_url": "https://www.sharesansar.com/company/kef2"
+      "url": "https://www.sharesansar.com/company/sahas",
+      "company_url": "https://www.sharesansar.com/company/sahas"
     },
     {
       "id": "debenture-1105-12000000",

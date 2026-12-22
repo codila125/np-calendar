@@ -8,42 +8,6 @@ X-WR-CALDESC:Opening and closing dates of stock issues in Nepal.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:issue-right-share-141-5275572-bookclosure@codila125.github.io
-DTSTAMP:20220204T000000Z
-DTSTART;VALUE=DATE:20220204
-DTEND;VALUE=DATE:20220205
-SUMMARY:Book closure: Shikhar Insurance Company Limited (SICL)
-DESCRIPTION:Right share · SICL\nBook closure: 4 Feb 2022\nShareholders mus
- t hold SICL by this date to be eligible for the right share.\nBuy at least
-  3 trading days before it: settlement is T+2.\nRatio: 10:3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book closure in 3 days: Shikhar Insurance Company Limited (SICL
- )
-TRIGGER;VALUE=DATE-TIME:20220201T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:issue-right-share-141-5275572@codila125.github.io
-DTSTAMP:20220315T000000Z
-DTSTART;VALUE=DATE:20220315
-DTEND;VALUE=DATE:20220405
-SUMMARY:Right share: Shikhar Insurance Company Limited (SICL)
-DESCRIPTION:Right share · SICL\nPrice: Rs 100\nUnits: 5\,275\,572\nRatio: 
- 10:3\nBook closure: 4 Feb 2022\nOpens 15 Mar 2022\, closes 4 Apr 2022\nIss
- ue manager: NIBL Ace Capital Ltd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Right share opens today: Shikhar Insurance Company Limited (SIC
- L)
-TRIGGER;VALUE=DATE-TIME:20220315T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:issue-right-share-527-10860000-bookclosure@codila125.github.io
 DTSTAMP:20220328T000000Z
 DTSTART;VALUE=DATE:20220328
@@ -109,22 +73,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Right share opens today: Nepal Finance Limited (NFS)
 TRIGGER;VALUE=DATE-TIME:20220520T031500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:issue-right-share-141-5275572-listing@codila125.github.io
-DTSTAMP:20220610T000000Z
-DTSTART;VALUE=DATE:20220610
-DTEND;VALUE=DATE:20220611
-SUMMARY:Lists today: Shikhar Insurance Company Limited (SICL)
-DESCRIPTION:Right share · SICL\nListing date: 10 Jun 2022\nApplication was
-  open 15 Mar 2022 to 4 Apr 2022
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lists today: Shikhar Insurance Company Limited (SICL)
-TRIGGER;VALUE=DATE-TIME:20220610T031500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
