@@ -2308,4 +2308,21 @@ DESCRIPTION:Right share opens today: NIC Asia Bank Limited (NICA)
 TRIGGER;VALUE=DATE-TIME:20270101T031500Z
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:issue-right-share-656-45738000-bookclosure@codila125.github.io
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Book closure: Sahas Urja Limited (SAHAS)
+DESCRIPTION:Right share · SAHAS\nBook closure: 1 Jan 2027\nShareholders mu
+ st hold SAHAS by this date to be eligible for the right share.\nBuy at lea
+ st 3 trading days before it: settlement is T+2.\nRatio: 1:1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book closure in 3 days: Sahas Urja Limited (SAHAS)
+TRIGGER;VALUE=DATE-TIME:20261229T031500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

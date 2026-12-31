@@ -5731,7 +5731,7 @@
       "opening_date": null,
       "closing_date": null,
       "last_closing_date": null,
-      "book_closure_date": null,
+      "book_closure_date": "2027-01-01",
       "listing_date": null,
       "dates_announced": false,
       "url": "https://www.sharesansar.com/company/sahas",
